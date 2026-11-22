@@ -21,8 +21,8 @@ export const notes: Note[] = [
     slug: "simulate-first",
     title: "Simulation",
     paragraphs: [
-      "For the Krysalis robotic hand project, before ordering the rev B PCBs, I wanted to do everything I could to make sure they wouldn't instantly fail on the bench. I ran hours of simulation in a combined test suite. I covered the assembly and electrical with MuJoCo and KiCad, using SIL and combined data feeds to recreate the whole system virtually.",
-      "I ran the suite over and over, and once it was pretty clean, the last run had no surprises. At that point, 66 of the 71 checks passed, three were known cases I had already accepted, and two failed. One of the failures was the motor current budget, which was 10 mA over the power cutoff. That's a one-line firmware fix, not a hardware change.",
+      "I was working on the Krysalis robotic hand, and before ordering the rev B PCBs, I wanted to do everything I could so that they wouldn't instantly fail on the bench. I ran hours of simulation in a combined test suite that included MuJoCo for the assembly, and KiCad and ngspice for the electrical side. I then used SIL and combined data feeds to recreate the whole system virtually.",
+      "I ran the suite over and over, and once it was pretty clean, the last run had no surprises. At that point, 66 of the 71 checks passed, three were known cases I had already accepted, and two failed. One of them was the motor current budget, which was 10 mA over the power cutoff. That's a one-line firmware fix, not a hardware change.",
       "I still don't fully trust the numbers, and I won't truly know how the system will perform until I'm testing it on the bench.",
     ],
     tools: ["ngspice", "MuJoCo", "Python", "zig cc", "arduino-cli", "KiCad"],
