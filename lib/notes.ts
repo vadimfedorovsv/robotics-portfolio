@@ -1,7 +1,7 @@
 // Short notes in Vadim's own words, from his interview answers (2026-11-18).
 // Each one gets its own page at /<slug>/. Only add text Vadim has read and approved.
 
-export type Note = { slug: string; title: string; paragraphs: string[]; list?: string[] };
+export type Note = { slug: string; title: string; paragraphs: string[]; list?: string[]; tools?: string[] };
 
 export const notes: Note[] = [
   {
@@ -18,13 +18,14 @@ export const notes: Note[] = [
     ],
   },
   {
-    slug: "two-second-crash",
-    title: "The two-second crash",
+    slug: "simulate-first",
+    title: "Simulation",
     paragraphs: [
-      "The Krysalis hand has 19 actuators, and for days its teleoperation kept crashing after about two seconds. We'd start controlling it, and two seconds later it would go down again.",
-      "I started by sending manual commands to each board on its own, then mimicked the teleoperation flow one step at a time. That's how I finally found that it was a software error, and where it was happening. The cause was I2C bus contention.",
-      "I rewrote the firmware on both signal paths. After that, control held at about 50 ms end-to-end latency.",
+      "For the Krysalis robotic hand project, before ordering the rev B PCBs, I wanted to do everything I could to make sure they wouldn't instantly fail on the bench. I ran hours of simulation in a combined test suite. I covered the assembly and electrical with MuJoCo and KiCad, using SIL and combined data feeds to recreate the whole system virtually.",
+      "I ran the suite over and over, and once it was pretty clean, the last run had no surprises. At that point, 66 of the 71 checks passed, three were known cases I had already accepted, and two failed. One of the failures was the motor current budget, which was 10 mA over the power cutoff. That's a one-line firmware fix, not a hardware change.",
+      "I still don't fully trust the numbers, and I won't truly know how the system will perform until I'm testing it on the bench.",
     ],
+    tools: ["ngspice", "MuJoCo", "Python", "zig cc", "arduino-cli", "KiCad"],
   },
   {
     slug: "debugging",

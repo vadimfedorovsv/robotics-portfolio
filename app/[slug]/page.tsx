@@ -42,6 +42,7 @@ function NotePage({ slug }: { slug: string }) {
             </ul>
           )}
         </div>
+        {n.tools && <p className="mt-10 text-[0.85em] text-subtle">Built with {n.tools.join(" · ")}</p>}
       </Reveal>
     </Shell>
   );
