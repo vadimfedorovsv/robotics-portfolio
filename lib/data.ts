@@ -205,7 +205,7 @@ export const education = {
   school: "University of California, Davis",
   degree: "B.S. Electrical Engineering",
   grad: "Expected June 2028",
-  gpa: "3.54",
+  gpa: "3.6",
   honors: "Dean's List, Fall 2025 & Winter 2025",
 };
 
