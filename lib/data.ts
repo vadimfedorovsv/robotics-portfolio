@@ -185,6 +185,20 @@ export const experience = [
     tags: ["Python", "BrainFlow"],
   },
   {
+    dates: "2026 – Now",
+    title: "Stage Manager",
+    org: "Whole Earth Festival · UC Davis",
+    body: "Stage manager for the Whole Earth Festival at UC Davis.",
+    tags: [],
+  },
+  {
+    dates: "2026 – Now",
+    title: "Event Staff",
+    org: "Activities and Recreation Center (ARC) · UC Davis",
+    body: "Event staff at the UC Davis Activities and Recreation Center.",
+    tags: [],
+  },
+  {
     dates: "2025 – 2026",
     title: "Projects Division Member",
     org: "Neurotech Club · UC Davis",
